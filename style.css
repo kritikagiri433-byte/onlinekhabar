@@ -1,0 +1,29 @@
+*{
+    margin:0;
+    padding:0;
+
+}
+body{
+    background-color : white;
+
+}
+.top-header{
+    background-color : blue;
+    display: flex;
+
+}
+
+.logo{
+    margin-top: -80px;
+    width: 20%;
+    height: 100px;
+    background-color: white;
+
+}
+
+.logo img{
+    height: 200px;
+    align-items: center;
+    padding: 0 4px;
+    width:100px;
+}
